@@ -1,0 +1,33 @@
+{
+  "name": "scrappa-test-app",
+  "version": "1.0.0",
+  "description": "Vue.js test application for scrappa-nodejs-prod package",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "scrappa-nodejs-prod": "file:../npm/scrappa-nodejs-prod",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vitejs/plugin-vue": "^4.5.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0"
+  },
+  "keywords": [
+    "vue",
+    "scrappa",
+    "api-testing",
+    "google-maps",
+    "google-search"
+  ],
+  "author": "Scrappa Test App",
+  "license": "MIT"
+}
